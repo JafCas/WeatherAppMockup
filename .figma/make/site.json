@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Provides a sleek, interactive single-page interface to quickly view current weather with responsive design and light/dark themes for all devices.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
