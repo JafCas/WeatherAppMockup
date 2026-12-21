@@ -1,0 +1,9 @@
+{
+  "install": "pnpm install --frozen-lockfile",
+  "terminals": [
+    {
+      "name": "Vite Dev Server",
+      "command": "pnpm dev"
+    }
+  ]
+}
